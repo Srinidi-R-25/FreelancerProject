@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Freelancer Login</title>
+    <style>
+        body {
+            background: #0f2027;
+            font-family: Arial;
+            color: white;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box {
+            background: #203a43;
+            padding: 40px;
+            border-radius: 10px;
+            width: 350px;
+        }
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            border-radius: 5px;
+            border: none;
+        }
+        button {
+            background: #00c6ff;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <form method="post" class="box">
+        {% csrf_token %}
+        <h2>Freelancer Login</h2>
+        <input type="text" name="username" placeholder="Username">
+        <input type="password" name="password" placeholder="Password">
+        <button type="submit">Login</button>
+    </form>
+</body>
+</html>

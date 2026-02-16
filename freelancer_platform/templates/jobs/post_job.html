@@ -1,0 +1,14 @@
+<h2>Post a Job</h2>
+
+<form method="post">
+  {% csrf_token %}
+
+  <input type="text" name="title" placeholder="Job Title"><br><br>
+  <input type="text" name="skills_required" placeholder="Skills Required"><br><br>
+  <input type="number" name="pay_per_hour" placeholder="Pay per Hour"><br><br>
+  <input type="text" name="experience_level" placeholder="Experience Level"><br><br>
+
+  <textarea name="description" placeholder="Job Description"></textarea><br><br>
+
+  <button type="submit">Post Job</button>
+</form>

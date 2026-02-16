@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Choose Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        .btn {
+            padding: 15px 30px;
+            margin: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+        .recruiter {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .freelancer {
+            background-color: #2196F3;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Login As</h1>
+
+    <a href="{% url 'recruiter_login' %}">
+        <button class="btn recruiter">Recruiter Login</button>
+    </a>
+
+    <a href="{% url 'freelancer_login' %}">
+        <button class="btn freelancer">Freelancer Login</button>
+    </a>
+
+</body>
+</html>
+<p style="margin-top:15px;">
+    Don't have an account? 
+    <a href="{% url 'register' %}">Register</a>
+</p>
